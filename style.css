@@ -1,0 +1,22 @@
+body { 
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+background-color: rgb(212, 233, 178);
+
+}
+.button { 
+padding: 15px 30px;
+font-size: 20px;
+background: rgb(236, 132, 62);
+border-radius: 50px;
+box-shadow: 0 5px 10px rgb(247, 154, 92);
+
+}
+.button:hover { 
+  box-shadow: 0 10px 20px crimson;
+
+}
+.button:active  { 
+background-color: rgb(159, 209, 243);
+}
